@@ -1,0 +1,13 @@
+# macOS system files
+.DS_Store
+
+# Editor settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+
+# Environment variables
+.env
+.env.local
