@@ -4,6 +4,38 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Triangle Workshop</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body></body>
+  <body>
+    <main class="mobile-wrapper">
+      <h1>
+        Triangle <br />
+        Workshop
+      </h1>
+      <button class="triangle-select" id="triangle-select">
+        Filler text <span class="down-arrow">></span>
+      </button>
+
+      <div class="triangle-panel">
+        <div class="triangle" id="triangle"></div>
+      </div>
+
+      <form class="measurements" id="measurements">
+        <h2>Measurements</h2>
+        <p>Enter the side lengths.</p>
+
+        <div class="input-group">
+          <label for="side-a">Side a (cm)</label>
+          <input type="number" id="side-a" name="side-a" />
+        </div>
+
+        <div class="input-group">
+          <label for="side-b">Side b (cm)</label>
+          <input type="number" id="side-b" name="side-b" />
+        </div>
+
+        <button type="submit" class="calculate">Calculate</button>
+      </form>
+    </main>
+  </body>
 </html>

@@ -1,0 +1,83 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-paper: #f6f5ef;
+  --color-ink: #25332f;
+  --color-geometry: #247c70;
+  --color-terracotta: #d97742;
+  --color-graphite: #52615b;
+  --color-grid: #dadfd6;
+  --color-white: #ffffff;
+}
+
+body {
+  font-family: monospace;
+  color: var(--color-ink);
+}
+
+.mobile-wrapper {
+  background-color: var(--color-paper);
+  min-height: 100vh;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.mobile-wrapper h1 {
+  margin-bottom: 2rem;
+}
+
+.triangle-panel {
+  background-color: var(--color-white);
+  height: 300px;
+  border-radius: 5px;
+  border: 1px solid var(--color-graphite);
+  margin-bottom: 2rem;
+}
+
+.triangle-select {
+  width: 100%;
+  margin-bottom: 2rem;
+  padding: 8px 16px;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-graphite);
+  border-radius: 5px;
+}
+
+.measurements {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-graphite);
+  border-radius: 5px;
+  padding: 1.5rem;
+}
+
+.measurements h2 {
+  margin-bottom: 1.2rem;
+}
+
+.measurements > p {
+  margin-bottom: 1rem;
+}
+
+.input-group {
+  margin-bottom: 1rem;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.input-group input {
+  display: block;
+  width: 100%;
+}
