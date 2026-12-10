@@ -12,10 +12,10 @@ Develop a responsive, accessible and interactive geometry application while impr
 - [x] Resolve Terminal tree command conflict
 - [x] Document development roadmap
 - [x] Establish design guide
-- [ ] Configure .gitignore
-- [ ] Initialise Git
-- [ ] Create GitHub repository
-- [ ] Initial commit and push
+- [x] Configure .gitignore
+- [x] Initialise Git
+- [x] Create GitHub repository
+- [x] Initial commit and push
 
 ## Development stages
 
